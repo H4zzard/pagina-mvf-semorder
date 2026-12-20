@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/collect/event",
+      "destination": "https://daniellereis.com/collect/event"
+    }
+  ]
+}
